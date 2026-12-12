@@ -276,6 +276,8 @@ int main()
 }
 # Output:
 <img width="1876" height="636" alt="5a" src="https://github.com/user-attachments/assets/da60dfcb-6458-4f7e-ba39-e07da0779e74" />
+<img width="871" height="270" alt="b" src="https://github.com/user-attachments/assets/ec9f5597-63f2-43a7-b429-4f02bddf22ae" />
+<img width="871" height="270" alt="b" src="https://github.com/user-attachments/assets/a879f56e-8f21-444c-a73b-04f9a39318f9" />
 
 
 # Result: 
