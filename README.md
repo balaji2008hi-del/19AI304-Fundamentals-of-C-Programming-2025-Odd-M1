@@ -115,7 +115,26 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+#include<stdio.h>
+
+int main()
+{
+    int a = 10;
+    float b = 3.14;
+    double c = 25.6789;
+    char d = 'A';
+
+    printf("Integer value = %d\n", a);
+    printf("Float value = %f\n", b);
+    printf("Double value = %lf\n", c);
+    printf("Character value = %c\n", d);
+
+    return 0;
+}
+
 # Output:
+<img width="1892" height="785" alt="3" src="https://github.com/user-attachments/assets/dfe24953-4410-4765-8218-2b057ba2f47a" />
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
