@@ -173,7 +173,44 @@ int main()
 ### Step 8:   
   Stop
 # Program:
+#include<stdio.h>
+
+int main()
+{
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d%d", &a, &b);
+
+    printf("\nArithmetic Operations:\n");
+    printf("Sum = %d\n", a + b);
+    printf("Difference = %d\n", a - b);
+    printf("Product = %d\n", a * b);
+
+    if(b != 0)
+    {
+        printf("Quotient = %d\n", a / b);
+        printf("Remainder = %d\n", a % b);
+    }
+    else
+    {
+        printf("Division by zero is not possible\n");
+    }
+
+    printf("\nBitwise Operations:\n");
+    printf("AND = %d\n", a & b);
+    printf("OR = %d\n", a | b);
+    printf("XOR = %d\n", a ^ b);
+    printf("Left Shift = %d\n", a << b);
+    printf("Right Shift = %d\n", a >> b);
+    printf("NOT of a = %d\n", ~a);
+    printf("NOT of b = %d\n", ~b);
+
+    return 0;
+}
 # Output:
+<img width="1901" height="850" alt="4" src="https://github.com/user-attachments/assets/d480f6cb-8c47-429f-a866-e66d3a44c431" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
